@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外食族如何避開塑膠｜Solo大乾貨週報</title>
+<meta name="description" content="一頁看懂外食容器：哪些可以、哪些要小心、哪些該避開。免費下載 PDF。">
+<meta property="og:title" content="外食族如何避開塑膠">
+<meta property="og:description" content="買餐、加熱之前，看一眼就好。免費下載 PDF。">
+<meta property="og:image" content="preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F5EFE6;color:#2E241C;font-family:'Noto Sans TC',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#7A4A2E}a:hover{color:#5A3420}
+.serif{font-family:'Noto Serif TC','Songti TC',serif}
+.m{display:none}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:80px;padding:96px 56px;max-width:1160px;margin:0 auto}
+.hero-text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px}
+h1{margin:0;font-weight:900;font-size:56px;line-height:1.2;letter-spacing:.01em}
+.rule{width:56px;height:3px;background:#A65F3A}
+.lead{margin:0;font-size:18px;line-height:1.9;color:#5C4E42;max-width:480px}
+.form{display:flex;flex-direction:column;gap:14px;margin-top:12px;max-width:440px}
+.field{display:flex;flex-direction:column;gap:8px}
+label{font-size:14px;font-weight:500;color:#5C4E42}
+input{height:52px;padding:0 18px;font-size:16px;border:1px solid #CBBBA8;border-radius:6px;background:#FFFCF7;color:#2E241C;font-family:inherit}
+input:focus{outline:2px solid #A65F3A;outline-offset:1px}
+.btn{display:flex;align-items:center;justify-content:center;height:56px;border:0;border-radius:6px;background:#7A4A2E;color:#FFF8EF;font-size:17px;font-weight:700;letter-spacing:.04em;font-family:inherit;cursor:pointer;text-decoration:none;margin-top:6px}
+.btn:hover{background:#5A3420;color:#FFF8EF}
+.btn[disabled]{opacity:.6;cursor:wait}
+.only{font-size:15px;text-align:center;padding:10px 0}
+.err{color:#A3352B;font-size:14px;min-height:20px;margin:0}
+.done{display:none;background:#FFFCF7;border:1px solid #E1D3C1;border-radius:8px;padding:28px;max-width:440px;margin-top:12px}
+.done h2{margin:0 0 10px;font-size:22px;font-weight:900}
+.done p{margin:0 0 12px;font-size:16px;line-height:1.85;color:#5C4E42}
+.step{display:flex;gap:12px;align-items:flex-start;background:#F5EFE6;border-radius:6px;padding:14px 16px;margin:14px 0}
+.step b{color:#A65F3A;font-family:'Noto Serif TC',serif}
+.small{font-size:14px;color:#7A6B5D}
+.cover-wrap{flex:0 1 360px;min-width:0;display:flex;justify-content:center}
+.cover{position:relative;width:340px;max-width:100%;border-radius:4px;overflow:hidden;box-shadow:0 2px 4px rgba(46,36,28,.08),0 24px 48px rgba(46,36,28,.16);background:#fff}
+.cover img{display:block;width:100%;height:auto}
+.blur{position:absolute;left:0;right:0;bottom:0;height:56%;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 24%);mask-image:linear-gradient(to bottom,transparent,#000 24%);background:rgba(245,239,230,.45)}
+.pill{position:absolute;left:0;right:0;bottom:36px;display:flex;justify-content:center}
+.pill span{background:#2E241C;color:#F5EFE6;font-size:14px;font-weight:700;letter-spacing:.04em;padding:10px 20px;border-radius:999px}
+.mobile-cover{display:none}
+.unlocked .blur,.unlocked .pill{display:none}
+.news{background:#EBE2D5;padding:96px 56px}
+.news-in{max-width:1048px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+.kicker{font-size:14px;font-weight:700;letter-spacing:.12em;color:#A65F3A}
+h3{margin:0;font-weight:900;font-size:40px;line-height:1.35}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:#F5EFE6;border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.num{font-size:15px;font-weight:600;color:#A65F3A}
+.card-t{font-size:21px;font-weight:700}
+.card-d{font-size:15px;line-height:1.9;color:#5C4E42}
+.letters{background:#FFFCF7;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px rgba(46,36,28,.06)}
+.letter{display:flex;gap:20px;align-items:flex-start;padding:24px 28px}
+.letter+.letter{border-top:1px solid #E6DACB}
+.dot{flex:0 0 auto;width:10px;height:10px;border-radius:5px;background:#A65F3A;margin-top:9px}
+.lt{font-size:18px;font-weight:700;line-height:1.55}
+.ls{font-size:14px;line-height:1.7;color:#7A6B5D;margin-top:6px}
+.foot-cta{display:none}
+.center{text-align:center;font-size:15px;color:#7A6B5D}
+@media (max-width:640px){
+ .hero{padding:48px 24px 40px;gap:24px;flex-direction:column;align-items:stretch}
+ .hero-text{gap:18px;flex-basis:auto}
+ h1{font-size:36px;line-height:1.25}
+ .lead{font-size:16px;line-height:1.85}
+ .mobile-cover{display:flex}.desktop-cover{display:none}
+ .cover{width:260px}
+ .pill{bottom:24px}.pill span{font-size:13px;padding:8px 16px}
+ .form{max-width:none;margin-top:0}
+ .hero-text .form,.hero-text .done{order:2}
+ .news{padding:56px 24px}
+ .news-in{gap:32px}
+ h3{font-size:28px;line-height:1.4}
+ .cards{grid-template-columns:1fr;gap:12px}
+ .card{flex-direction:row;padding:22px 20px;gap:16px}
+ .card-t{font-size:18px}
+ .letter{padding:20px}.dot{display:none}.lt{font-size:16px;line-height:1.6}
+ .foot-cta{display:flex}
+ .m{display:inline}
+}
+</style>
+</head>
+<body>
+<main>
+ <section class="hero">
+  <div class="hero-text" id="top">
+   <h1 class="serif">外食族<br class="m">如何避開塑膠</h1>
+   <div class="rule"></div>
+   <p class="lead">存在手機裡，買餐前、加熱前打開看一眼。翻到容器底部對照符號，就知道可以、要小心，還是要避開</p>
+   <div class="cover-wrap mobile-cover"></div>
+   <form class="form" id="f" novalidate>
+    <div class="field"><label for="nm">姓名</label><input id="nm" name="first_name" type="text" placeholder="怎麼稱呼你" autocomplete="given-name"></div>
+    <div class="field"><label for="em">Email</label><input id="em" name="email_address" type="email" placeholder="name@example.com" autocomplete="email" required></div>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" type="submit" id="go">下載 PDF，同時訂閱週報</button>
+    <a class="only" id="only" href="guide.pdf" download="外食族如何避開塑膠.pdf">只下載，不訂閱</a>
+   </form>
+   <div class="done" id="done" role="status">
+    <h2 class="serif">PDF 已經開始下載</h2>
+    <p>謝謝你，<span id="who"></span>。還差最後一步：</p>
+    <div class="step"><b>1</b><div>打開信箱，找一封來自 <b>Solo大乾哥</b> 的信</div></div>
+    <div class="step"><b>2</b><div>按信裡的「確認訂閱」，之後才收得到每週的週報</div></div>
+    <p class="small">找不到信的話，看一下垃圾信件或「促銷內容」分類。<br>PDF 沒有自動下載？<a href="guide.pdf" download="外食族如何避開塑膠.pdf">點這裡下載</a></p>
+   </div>
+  </div>
+  <div class="cover-wrap desktop-cover">
+   <div class="cover" id="cover">
+    <img src="preview.png" alt="外食族如何避開塑膠 PDF 第一頁預覽" width="909" height="1287">
+    <div class="blur"></div>
+    <div class="pill"><span>填寫後解鎖完整 PDF</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="news">
+  <div class="news-in">
+   <div style="display:flex;flex-direction:column;gap:18px;max-width:700px">
+    <div class="kicker">Solo大乾貨週報</div>
+    <h3 class="serif">影片裝不下的<br>我寫在每週的信裡</h3>
+    <p class="lead" style="font-size:17px">如果這份 PDF 對你有用，你大概也會喜歡這些</p>
+   </div>
+   <div class="cards">
+    <div class="card"><div class="num serif">01</div><div><div class="card-t">我的運動備賽</div><div class="card-d">從半馬到 HYROX，我怎麼安排訓練、在哪裡卡關、怎麼調整，完整寫給你</div></div></div>
+    <div class="card"><div class="num serif">02</div><div><div class="card-t">影片背後的研究</div><div class="card-d">每週拍片時讀的文獻，放不進影片的部分，整理成你讀得懂的話</div></div></div>
+    <div class="card"><div class="num serif">03</div><div><div class="card-t">每週的新鮮事</div><div class="card-d">世界各地的新科學、新科技、新事件，挑出跟愛運動、重視生活的你有關的</div></div></div>
+   </div>
+   <div style="display:flex;flex-direction:column;gap:16px">
+    <div class="kicker">你可能會收到這樣的信</div>
+    <div class="letters">
+     <div class="letter"><div class="dot"></div><div><div class="lt">一雙跟肥皂差不多重的鞋，讓人類第一次跑進 2 小時：鞋子到底幫了多少？</div><div class="ls">倫敦馬拉松 1:59:30 背後，鞋、補給、訓練各占了什麼角色</div></div></div>
+     <div class="letter"><div class="dot"></div><div><div class="lt">熬夜後該補眠還是去運動？運動 20 分鐘，記憶表現跟睡 90 分鐘差不多</div><div class="ls">兩種方法都有效，但幫大腦的方式完全不同</div></div></div>
+    </div>
+   </div>
+   <a class="btn foot-cta" href="#top">我要訂閱，順便拿 PDF</a>
+   <div class="center">每週一封，隨時可以退訂</div>
+  </div>
+ </section>
+</main>
+<script>
+// Kit form that receives subscribers (its confirmation email is the 贈品信).
+var KIT_FORM_ID = '10346273';
+var PDF = 'guide.pdf';
+var f = document.getElementById('f'), go = document.getElementById('go'), err = document.getElementById('err');
+
+// On phones, the cover sits between the intro and the form.
+function placeCover(){
+  var cover = document.getElementById('cover');
+  var target = window.matchMedia('(max-width:640px)').matches ? document.querySelector('.mobile-cover') : document.querySelector('.desktop-cover');
+  if (cover.parentNode !== target) target.appendChild(cover);
+}
+placeCover(); window.addEventListener('resize', placeCover);
+
+function download(){
+  var a = document.createElement('a');
+  a.href = PDF; a.download = '外食族如何避開塑膠.pdf';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+f.addEventListener('submit', function(e){
+  e.preventDefault();
+  var email = document.getElementById('em').value.trim();
+  var name = document.getElementById('nm').value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = '請輸入正確的 Email'; document.getElementById('em').focus(); return; }
+  err.textContent = '';
+  var body = new FormData();
+  body.append('email_address', email);
+  if (name) body.append('fields[first_name]', name);
+  fetch('https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors', keepalive: true }).catch(function(){});
+  document.getElementById('who').textContent = name || '朋友';
+  f.style.display = 'none';
+  document.getElementById('done').style.display = 'block';
+  document.getElementById('cover').classList.add('unlocked');
+  download();
+});
+</script>
+</body>
+</html>
