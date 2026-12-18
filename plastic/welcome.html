@@ -33,6 +33,8 @@ h2{margin:0;font-weight:900;font-size:26px;line-height:1.4}
 .tab[aria-selected=true]{background:#2E241C;border-color:#2E241C;color:#FFF8EF}
 .panel{display:none;margin-top:24px}
 .panel.on{display:block}
+.shot{background:#EFE7DA;border-radius:8px;padding:8px;text-align:center}
+.shot img{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
 .step{display:grid;grid-template-columns:1fr 240px;gap:28px;align-items:center;background:#FFFCF7;border-radius:8px;padding:28px;margin-bottom:16px;box-shadow:0 1px 2px rgba(46,36,28,.06)}
 .num{font-family:'Noto Serif TC',serif;font-weight:900;font-size:15px;color:#A65F3A;letter-spacing:.1em}
 .step h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
@@ -105,94 +107,22 @@ h2{margin:0;font-weight:900;font-size:26px;line-height:1.4}
    <button class="tab" role="tab" aria-selected="false" data-t="ios">iPhone 郵件</button>
   </div>
 
-  <!-- Gmail 手機 -->
   <div class="panel on" id="p-gm" role="tabpanel">
-   <div class="step">
-    <div><div class="num">STEP 1</div><h3>打開確認信，點寄件人</h3><p>點信件上方的「Solo大乾哥」名字或頭像。</p></div>
-    <div class="mock" aria-hidden="true"><div class="bar"></div>
-     <div class="nm" style="font-size:13px;margin-bottom:10px">最後一步：確認訂閱…</div>
-     <div class="row"><div class="row tap" style="padding:2px 6px 2px 2px"><div class="av">S</div><div><div class="nm">Solo大乾哥</div><div class="mt">寄給我</div></div></div></div>
-     <div class="line" style="width:92%;margin-top:14px"></div><div class="line" style="width:70%"></div><div class="line" style="width:84%"></div>
-    </div>
-   </div>
-   <div class="step">
-    <div><div class="num">STEP 2</div><h3>按「加入聯絡人」</h3><p>跳出寄件人資訊後，按加入聯絡人，再按「儲存」。</p></div>
-    <div class="mock" aria-hidden="true"><div class="bar"></div>
-     <div class="card" style="margin-top:0">
-      <div class="row"><div class="av" style="width:36px;height:36px;font-size:14px">S</div><div><div class="nm">Solo大乾哥</div><div class="mt">solo@solosolo.tw</div></div></div>
-      <div class="btnrow"><span class="chip">傳送電子郵件</span><span class="chip hl tap">＋ 加入聯絡人</span></div>
-     </div>
-    </div>
-   </div>
-   <div class="step">
-    <div><div class="num">STEP 3</div><h3>信在「促銷內容」的話，移到「主要」</h3><p>打開信，按右上角「⋮」→「移至」→ 選「主要」。之後的週報就會直接進收件匣。</p></div>
-    <div class="mock" aria-hidden="true" style="min-height:178px"><div class="bar"></div>
-     <div class="row"><span class="mt">←</span><span class="dots tap" style="padding:0 6px">⋮</span></div>
-     <div class="menu"><div>標示為未讀</div><div class="hl">移至 → 主要</div><div>加上標籤</div><div>檢舉垃圾郵件</div></div>
-     <div class="line" style="width:60%;margin-top:18px"></div><div class="line" style="width:40%"></div>
-    </div>
-   </div>
+   <div class="shot"><img src="../assets/add-contact-gmail-app.jpg" alt="手機 Gmail App 加入聯絡人圖解" width="340"></div>
+   <div class="tip" style="margin-top:16px"><b>信在「促銷內容」的話：</b>打開信，按右上角「⋮」→「移至」→ 選「主要」，之後的週報就會直接進收件匣。</div>
   </div>
 
-  <!-- Gmail 電腦 -->
   <div class="panel" id="p-gd" role="tabpanel">
-   <div class="step">
-    <div><div class="num">STEP 1</div><h3>滑鼠移到寄件人名字上</h3><p>打開信後，把滑鼠停在「Solo大乾哥」上，會跳出一張小卡片。</p></div>
-    <div class="mock desk" aria-hidden="true">
-     <div class="row"><div class="av">S</div><div class="nm tap" style="padding:2px 4px">Solo大乾哥</div><span class="mt" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">&lt;solo@solosolo.tw&gt;</span></div>
-     <div class="card">
-      <div class="row"><div class="av">S</div><div><div class="nm">Solo大乾哥</div><div class="mt">solo@solosolo.tw</div></div></div>
-     </div>
-    </div>
-   </div>
-   <div class="step">
-    <div><div class="num">STEP 2</div><h3>按小卡片上的「加入聯絡人」</h3><p>圖示是一個人加一個「＋」，按下去就加好了。</p></div>
-    <div class="mock desk" aria-hidden="true">
-     <div class="card" style="margin-top:0">
-      <div class="row"><div class="av" style="width:36px;height:36px;font-size:14px">S</div><div><div class="nm">Solo大乾哥</div><div class="mt">solo@solosolo.tw</div></div></div>
-      <div class="btnrow"><span class="chip">傳送郵件</span><span class="chip hl tap">＋ 加入聯絡人</span></div>
-     </div>
-    </div>
-   </div>
-   <div class="step">
-    <div><div class="num">STEP 3</div><h3>把信從「促銷內容」拖到「主要」</h3><p>Gmail 會問「以後來自這個寄件者的郵件都要這樣處理嗎？」按「是」。</p></div>
-    <div class="mock desk" aria-hidden="true">
-     <div class="tabsmock"><span class="tap" style="padding:6px 8px">主要</span><span class="act">促銷內容</span><span>社交網路</span></div>
-     <div class="drag"><span class="nm">Solo大乾哥</span> <span class="mt">最後一步：確認訂閱…</span></div>
-     <div class="mt" style="margin-top:8px"><span class="arrow">↖</span> 按住這封信，拖到「主要」</div>
-    </div>
-   </div>
+   <div class="shot"><img src="../assets/add-contact-gmail-web.jpg" alt="電腦 Gmail 加入聯絡人圖解" width="340"></div>
+   <div class="tip" style="margin-top:16px"><b>信在「促銷內容」的話：</b>把這封信拖到「主要」分頁，Gmail 問「以後都這樣處理嗎？」時按「是」。</div>
   </div>
 
-  <!-- iPhone 郵件 -->
   <div class="panel" id="p-ios" role="tabpanel">
-   <div class="step">
-    <div><div class="num">STEP 1</div><h3>打開確認信，點寄件人</h3><p>在 iPhone 內建的「郵件」App 打開信，點上方的「Solo大乾哥」。</p></div>
-    <div class="mock" aria-hidden="true"><div class="bar"></div>
-     <div class="row"><div class="av">S</div><div><div class="nm tap ios-blue" style="padding:1px 4px">Solo大乾哥</div><div class="mt">收件者：我</div></div></div>
-     <div class="line" style="width:90%;margin-top:14px"></div><div class="line" style="width:66%"></div><div class="line" style="width:80%"></div>
-    </div>
-   </div>
-   <div class="step">
-    <div><div class="num">STEP 2</div><h3>按「建立新聯絡人」，再按「完成」</h3><p>也可以選「加入現有聯絡人」。</p></div>
-    <div class="mock" aria-hidden="true"><div class="bar"></div>
-     <div style="text-align:center"><div class="av" style="width:40px;height:40px;margin:0 auto;font-size:15px">S</div><div class="nm" style="margin-top:6px">Solo大乾哥</div><div class="mt">solo@solosolo.tw</div></div>
-     <div class="card" style="padding:0">
-      <div class="ios-blue tap" style="padding:9px 10px;border-radius:8px">建立新聯絡人</div>
-      <div class="ios-blue" style="padding:9px 10px;border-top:1px solid #EEE">加入現有聯絡人</div>
-     </div>
-    </div>
-   </div>
-   <div class="step">
-    <div><div class="num">STEP 3</div><h3>信在「垃圾郵件」的話，移回收件匣</h3><p>打開信，按上方提示的「移到收件匣」。</p></div>
-    <div class="mock" aria-hidden="true"><div class="bar"></div>
-     <div class="banner">這封郵件在「垃圾郵件」中。<br><span class="ios-blue tap" style="display:inline-block;margin-top:4px;padding:1px 4px">移到收件匣</span></div>
-     <div class="line" style="width:88%"></div><div class="line" style="width:62%"></div>
-    </div>
-   </div>
+   <div class="shot"><img src="../assets/add-contact-iphone.jpg" alt="iPhone 郵件加入聯絡人圖解" width="340"></div>
+   <div class="tip" style="margin-top:16px"><b>信在「垃圾郵件」的話：</b>打開信，按上方提示的「移到收件匣」。</div>
   </div>
 
-  <div class="tip"><b>最簡單的一招：</b>收到第一封週報時，直接回信跟我說聲嗨，或回一句你最想看什麼主題。有來回通信過的寄件人，信箱會比較信任，我也會看到你的留言。</div>
+  <div class="tip" style="margin-top:16px"><b>最簡單的一招：</b>收到第一封週報時，直接回信跟我說聲嗨，或回一句你最想看什麼主題。有來回通信過的寄件人，信箱會比較信任，我也會看到你的留言。</div>
  </section>
 
  <p class="closing">再次謝謝你。我們下週見。</p>
