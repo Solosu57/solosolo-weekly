@@ -22,7 +22,7 @@ a{color:#7A4A2E}a:hover{color:#5A3420}
 .m{display:none}
 .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:80px;padding:96px 56px;max-width:1160px;margin:0 auto}
 .hero-text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px}
-h1{margin:0;font-weight:900;font-size:56px;line-height:1.2;letter-spacing:.01em}
+h1{margin:0;font-weight:900;font-size:clamp(40px,4.6vw,56px);line-height:1.2;letter-spacing:.01em;text-wrap:balance;word-break:keep-all}
 .rule{width:56px;height:3px;background:#A65F3A}
 .lead{margin:0;font-size:18px;line-height:1.9;color:#5C4E42;max-width:480px}
 .form{display:flex;flex-direction:column;gap:14px;margin-top:12px;max-width:440px}
@@ -173,7 +173,7 @@ f.addEventListener('submit', function(e){
   var body = new FormData();
   body.append('email_address', email);
   if (name) body.append('fields[first_name]', name);
-  fetch('https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors', keepalive: true }).catch(function(){});
+  fetch('https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions', { method: 'POST', body: body, headers: { 'Accept': 'application/json' }, keepalive: true }).catch(function(){});
   document.getElementById('who').textContent = name || '朋友';
   f.style.display = 'none';
   document.getElementById('done').style.display = 'block';
