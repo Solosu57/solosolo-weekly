@@ -13,11 +13,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#F5EFE6;color:#2E241C;font-family:'Noto Sans TC',system-ui,-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#F5EFE6;color:#2E241C;font-family:'Noto Serif TC','Songti TC','PMingLiU',serif;-webkit-font-smoothing:antialiased}
 a{color:#7A4A2E}a:hover{color:#5A3420}
 .serif{font-family:'Noto Serif TC','Songti TC',serif}
 .top{max-width:1080px;margin:0 auto;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #E1D3C1}
@@ -136,6 +136,7 @@ footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:#7A6B5D}
   var f = document.getElementById('f'), go = document.getElementById('go'), err = document.getElementById('err');
   var nm = document.getElementById('nm'), em = document.getElementById('em'), done = document.getElementById('done');
   var busy = false;
+  function normEmail(v){ return String(v||'').replace(/[\uFF01-\uFF5E]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0);}).replace(/[\u3002\uFF61]/g,'.').replace(/[\s\u200B-\u200D\uFEFF\u3000]+/g,'').toLowerCase(); }
 
   function post(body, ms){
     return new Promise(function(resolve, reject){
@@ -154,7 +155,7 @@ footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:#7A6B5D}
 
   function build(){
     var b = new FormData();
-    b.append('email_address', em.value.trim());
+    b.append('email_address', normEmail(em.value));
     var n = nm.value.trim();
     if (n) b.append('fields[first_name]', n);
     return b;
@@ -165,9 +166,9 @@ footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:#7A6B5D}
     if (busy) return;
     err.textContent = '';
     if (document.getElementById('web').value) return;
-    var email = em.value.trim().replace(/\s+/g, '');
+    var email = normEmail(em.value);
     em.value = email;
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Email 好像少了什麼，再檢查一下'; em.focus(); return; }
+    if (!/^[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$/.test(email)) { err.textContent = /@[a-z0-9\-]+$/.test(email) ? 'Email 後面好像少了 .com，再檢查一下' : 'Email 好像少了什麼，再檢查一下'; em.focus(); return; }
     busy = true; go.disabled = true; go.textContent = '送出中…';
     post(build(), 10000).catch(function(e){
       if (e && e.server) throw e;

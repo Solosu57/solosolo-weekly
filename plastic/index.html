@@ -13,10 +13,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#F5EFE6;color:#2E241C;font-family:'Noto Sans TC',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#F5EFE6;color:#2E241C;font-family:'Noto Serif TC','Songti TC','PMingLiU',serif;-webkit-font-smoothing:antialiased}
 a{color:#7A4A2E}a:hover{color:#5A3420}
 .serif{font-family:'Noto Serif TC','Songti TC',serif}
 .m{display:none}
@@ -164,9 +164,10 @@ function download(){
   document.body.appendChild(a); a.click(); a.remove();
 }
 
+function normEmail(v){ return String(v||'').replace(/[\uFF01-\uFF5E]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0);}).replace(/[\u3002\uFF61]/g,'.').replace(/[\s\u200B-\u200D\uFEFF\u3000]+/g,'').toLowerCase(); }
 f.addEventListener('submit', function(e){
   e.preventDefault();
-  var email = document.getElementById('em').value.trim();
+  var email = normEmail(document.getElementById('em').value); document.getElementById('em').value = email;
   var name = document.getElementById('nm').value.trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = '請輸入正確的 Email'; document.getElementById('em').focus(); return; }
   err.textContent = '';
