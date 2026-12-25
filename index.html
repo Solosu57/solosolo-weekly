@@ -146,7 +146,7 @@ footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:#7A6B5D}
       }).then(function(r){
         clearTimeout(t);
         return r.json().catch(function(){ return {}; }).then(function(j){
-          if (r.ok && (!j.status || j.status === 'success')) resolve(j); else reject(new Error('bad'));
+          if (r.ok && (!j.status || j.status === 'success')) resolve(j); else { var e2 = new Error('bad'); e2.server = true; reject(e2); }
         });
       }).catch(function(e){ clearTimeout(t); reject(e); });
     });
@@ -169,17 +169,18 @@ footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:#7A6B5D}
     em.value = email;
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Email 好像少了什麼，再檢查一下'; em.focus(); return; }
     busy = true; go.disabled = true; go.textContent = '送出中…';
-    post(build(), 12000).catch(function(){
+    post(build(), 10000).catch(function(e){
+      if (e && e.server) throw e;
       go.textContent = '再試一次中…';
-      return post(build(), 15000);
+      return post(build(), 10000);
     }).then(function(){
       document.getElementById('sentTo').textContent = email;
       f.style.display = 'none';
       done.style.display = 'flex';
       var b = document.getElementById('backBtn'); if (b) b.style.display = 'none';
       done.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }).catch(function(){
-      err.textContent = '網路好像不太穩，沒有送出成功，請再按一次';
+    }).catch(function(e){
+      err.textContent = (e && e.server) ? '沒有送出成功，請確認 Email 正確後再按一次' : '網路好像不太穩，沒有送出成功，請再按一次';
     }).then(function(){
       busy = false; go.disabled = false; go.textContent = '免費訂閱週報';
     });
