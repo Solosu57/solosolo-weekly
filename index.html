@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo大乾貨週報｜每週一封輕鬆又有趣的生活與運動科學</title>
+<meta name="description" content="影片放不進去的，我寫在每週的信裡。每週一封輕鬆又有趣的生活與運動科學，免費訂閱">
+<meta property="og:title" content="Solo大乾貨週報">
+<meta property="og:description" content="影片放不進去的，我寫在每週的信裡。每週一封輕鬆又有趣的生活與運動科學">
+<meta property="og:image" content="https://weekly.solosolo.tw/assets/solo-rowing.jpg">
+<meta property="og:url" content="https://weekly.solosolo.tw/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F5EFE6;color:#2E241C;font-family:'Noto Sans TC',system-ui,-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#7A4A2E}a:hover{color:#5A3420}
+.serif{font-family:'Noto Serif TC','Songti TC',serif}
+.top{max-width:1080px;margin:0 auto;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #E1D3C1}
+.top b{font-size:18px;font-weight:900}
+.top span{font-size:13px;color:#7A6B5D}
+.hero{max-width:1080px;margin:0 auto;padding:40px 24px 56px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.text{flex:999 1 460px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.kicker{margin:0;font-size:13px;font-weight:700;letter-spacing:.12em;color:#A65F3A}
+h1{margin:0;font-weight:900;font-size:clamp(30px,4.4vw,48px);line-height:1.35;word-break:keep-all}
+.rule{width:52px;height:3px;background:#A65F3A}
+.lead{margin:0;font-size:17px;line-height:1.85;color:#5C4E42}
+form{display:flex;flex-direction:column;gap:14px;max-width:440px;margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.field{flex:1 1 180px;display:flex;flex-direction:column;gap:8px}
+.field.em{flex:2 1 240px}
+label{font-size:14px;font-weight:500;color:#5C4E42}
+input{width:100%;height:52px;padding:0 16px;font-size:16px;border:1px solid #CBBBA8;border-radius:6px;background:#FFFCF7;color:#2E241C;font-family:inherit;-webkit-appearance:none;appearance:none}
+input:focus{outline:2px solid #A65F3A;outline-offset:1px}
+button{height:56px;border:0;border-radius:6px;background:#7A4A2E;color:#FFF8EF;font-size:17px;font-weight:700;letter-spacing:.04em;font-family:inherit;cursor:pointer;-webkit-appearance:none}
+button:hover{background:#5A3420}
+button[disabled]{opacity:.65;cursor:wait}
+.hint{margin:0;font-size:13px;color:#7A6B5D}
+.err{margin:0;font-size:14px;color:#A3352B}.err:empty{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done{display:none;max-width:440px;background:#FFFCF7;border:1px solid #E1D3C1;border-radius:8px;padding:26px 22px;flex-direction:column;gap:14px}
+.done h2{margin:0;font-size:24px;font-weight:900;line-height:1.4}
+.done p{margin:0;font-size:15px;line-height:1.85;color:#5C4E42}
+.step{display:flex;gap:12px;background:#F5EFE6;border-radius:6px;padding:13px 15px;font-size:14px;line-height:1.75;color:#5C4E42}
+.step b.n{color:#A65F3A}
+.btn2{display:flex;align-items:center;justify-content:center;height:52px;border-radius:6px;background:#7A4A2E;color:#FFF8EF;font-size:16px;font-weight:700;text-decoration:none}
+.btn2:hover{color:#FFF8EF;background:#5A3420}
+.again{font-size:13px;color:#7A6B5D;text-align:center}
+.again button{height:auto;background:none;color:#7A4A2E;font-size:13px;font-weight:500;text-decoration:underline;padding:0;letter-spacing:0}
+.me{flex:1 1 300px;display:flex;flex-direction:column;gap:14px;align-items:center}
+.me img{width:100%;max-width:360px;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:0 24px 48px rgba(46,36,28,.16)}
+.me p{margin:0;max-width:360px;font-size:14px;line-height:1.8;color:#5C4E42}
+.me p b{color:#2E241C}
+.mini{display:none}
+.weekly{background:#EBE2D5;padding:56px 24px 72px}
+.weekly-in{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#F5EFE6;border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.card .num{color:#A65F3A;font-weight:600}
+.card .t{font-size:19px;font-weight:700}
+.card .d{font-size:15px;line-height:1.8;color:#5C4E42}
+.back{display:none;align-items:center;justify-content:center;height:52px;border:1.5px solid #7A4A2E;border-radius:6px;font-size:16px;font-weight:700;text-decoration:none}
+footer{padding:28px 24px 40px;text-align:center;font-size:12px;color:#7A6B5D}
+@media (max-width:700px){
+  .hero{padding-top:32px;gap:0}
+  .me{display:none}
+  .mini{display:flex;gap:14px;align-items:center;background:#FFFCF7;border:1px solid #E1D3C1;border-radius:8px;padding:14px;margin-top:28px}
+  .mini img{width:68px;height:68px;border-radius:50%;object-fit:cover;flex-shrink:0}
+  .mini p{margin:0;font-size:14px;line-height:1.75;color:#5C4E42}
+  .mini p b{color:#2E241C}
+  .back{display:flex}
+}
+</style>
+</head>
+<body>
+<div class="top"><b class="serif">Solo大乾貨週報</b><span>每週一封</span></div>
+
+<section class="hero">
+  <div class="text">
+    <p class="kicker">從 YOUTUBE 留言來的你</p>
+    <h1 class="serif">影片放不進去的，<br>我寫在每週的信裡</h1>
+    <div class="rule"></div>
+    <p class="lead">每週一封輕鬆又有趣的生活與運動科學<br>免費，隨時可以退訂</p>
+
+    <form id="f" novalidate>
+      <div class="row">
+        <div class="field"><label for="nm">怎麼稱呼你</label><input id="nm" name="first_name" type="text" autocomplete="given-name" placeholder="名字或暱稱" maxlength="40"></div>
+        <div class="field em"><label for="em">Email</label><input id="em" name="email_address" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required></div>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="web">網站</label><input id="web" type="text" tabindex="-1" autocomplete="off"></div>
+      <button id="go" type="submit">免費訂閱週報</button>
+      <p class="err" id="err" role="alert"></p>
+      <p class="hint">送出後會收到一封確認信，按一下就完成</p>
+    </form>
+
+    <div class="done" id="done" role="status">
+      <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#A65F3A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <h2 class="serif">還差一步：<br>去信箱按確認</h2>
+      <p>我剛寄了一封確認信到 <b id="sentTo" style="color:#2E241C;word-break:break-all"></b>，按信裡的「確認訂閱」，下一封週報就會寄給你</p>
+      <div class="step"><b class="n serif">1</b><span>寄件人是 <b style="color:#2E241C">Solo大乾哥</b>，主旨「最後一步：確認訂閱」</span></div>
+      <div class="step"><b class="n serif">2</b><span>沒看到？找找「促銷內容」或垃圾信件夾</span></div>
+      <a class="btn2" href="https://www.youtube.com/@solosu57/videos">回 YouTube 繼續看影片</a>
+      <p class="again">打錯 Email？<button type="button" id="redo">重新填寫</button></p>
+    </div>
+
+    <div class="mini"><img src="assets/solo-rowing.jpg" alt="Solo大乾哥在 HYROX 比賽划船"><p><b>嗨，我是 Solo大乾哥</b><br>在高雄經營跑班，自己也在備賽 HYROX 和半馬，拍片讀的研究很多沒放進影片，都寫在這裡</p></div>
+  </div>
+
+  <div class="me">
+    <img src="assets/solo-rowing.jpg" alt="Solo大乾哥在 HYROX 比賽划船">
+    <p><b>嗨，我是 Solo大乾哥</b><br>在高雄經營跑班，自己也在備賽 HYROX 和半馬，拍片讀的研究很多沒放進影片，都寫在這裡</p>
+  </div>
+</section>
+
+<section class="weekly">
+  <div class="weekly-in">
+    <p class="kicker">每週你會收到</p>
+    <div class="cards">
+      <div class="card"><span class="num serif">01</span><span class="t">影片背後的研究</span><span class="d">每支影片我都讀了一堆論文，放不進去的有趣細節寫給你看</span></div>
+      <div class="card"><span class="num serif">02</span><span class="t">我的備賽紀錄</span><span class="d">HYROX 怎麼練、半馬怎麼跑，課表和心得都會分享</span></div>
+      <div class="card"><span class="num serif">03</span><span class="t">這週的新鮮事</span><span class="d">值得知道的運動、生活科學和新玩意，幫你挑好了</span></div>
+    </div>
+    <a class="back" href="#top" id="backBtn">回到上面訂閱</a>
+  </div>
+</section>
+
+<footer>© 2026 Solo大乾哥・Solo大乾貨週報</footer>
+
+<script>
+(function(){
+  var KIT_FORM_ID = '10346273';
+  var f = document.getElementById('f'), go = document.getElementById('go'), err = document.getElementById('err');
+  var nm = document.getElementById('nm'), em = document.getElementById('em'), done = document.getElementById('done');
+  var busy = false;
+
+  function post(body, ms){
+    return new Promise(function(resolve, reject){
+      var ctrl = ('AbortController' in window) ? new AbortController() : null;
+      var t = setTimeout(function(){ if (ctrl) ctrl.abort(); reject(new Error('timeout')); }, ms);
+      fetch('https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions', {
+        method: 'POST', body: body, headers: { 'Accept': 'application/json' }, signal: ctrl ? ctrl.signal : undefined
+      }).then(function(r){
+        clearTimeout(t);
+        return r.json().catch(function(){ return {}; }).then(function(j){
+          if (r.ok && (!j.status || j.status === 'success')) resolve(j); else reject(new Error('bad'));
+        });
+      }).catch(function(e){ clearTimeout(t); reject(e); });
+    });
+  }
+
+  function build(){
+    var b = new FormData();
+    b.append('email_address', em.value.trim());
+    var n = nm.value.trim();
+    if (n) b.append('fields[first_name]', n);
+    return b;
+  }
+
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (busy) return;
+    err.textContent = '';
+    if (document.getElementById('web').value) return;
+    var email = em.value.trim().replace(/\s+/g, '');
+    em.value = email;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Email 好像少了什麼，再檢查一下'; em.focus(); return; }
+    busy = true; go.disabled = true; go.textContent = '送出中…';
+    post(build(), 12000).catch(function(){
+      go.textContent = '再試一次中…';
+      return post(build(), 15000);
+    }).then(function(){
+      document.getElementById('sentTo').textContent = email;
+      f.style.display = 'none';
+      done.style.display = 'flex';
+      var b = document.getElementById('backBtn'); if (b) b.style.display = 'none';
+      done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function(){
+      err.textContent = '網路好像不太穩，沒有送出成功，請再按一次';
+    }).then(function(){
+      busy = false; go.disabled = false; go.textContent = '免費訂閱週報';
+    });
+  });
+
+  document.getElementById('redo').addEventListener('click', function(){
+    done.style.display = 'none'; f.style.display = 'flex';
+    var b = document.getElementById('backBtn'); if (b) b.style.display = '';
+    em.focus(); em.select();
+  });
+
+  document.getElementById('backBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setTimeout(function(){ nm.focus({ preventScroll: true }); }, 400);
+  });
+})();
+</script>
+</body>
+</html>
